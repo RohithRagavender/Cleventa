@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Disable all mouse interactions */
+* {
+  pointer-events: none !important;
+}
+
+/* Re-enable for specific elements if needed */
+button, 
+a, 
+input, 
+textarea, 
+select,
+[role="button"] {
+  pointer-events: auto !important;
+}
